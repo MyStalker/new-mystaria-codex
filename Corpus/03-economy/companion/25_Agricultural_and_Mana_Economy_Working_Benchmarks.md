@@ -1,0 +1,137 @@
+# 25 Agricultural and Mana Economy Working Benchmarks
+
+**Scope:** economic reference / working benchmarks. Extracted source passages; any quantitative game-mechanics passages withheld in high-risk manuscripts are not silently reconstructed. Use current rules first.
+
+Source: economy-source/25_Agricultural_and_Mana_Economy_Working_Benchmarks.md; snapshot d5ccdaf56a10b7044aaf2203638c0a9cf22f2e7b.
+
+## November 24, 2026 — Author approval: machinery component valuation and Leywell materials
+
+Author accepts the preceding component-value distinction and design philosophies: retain current experimental stock price candidates Boughsteel 0.18, Springsteel 0.90, Hearthiron 0.70, Nullporcelain 0.60 silver/kg; no further stock-price increase required for now. Allocate fabrication costs to finished components in reference recipes; illustrative harvester assembly purchase-value allocation engine/gearbox/mana systems 805, frame 225, other systems 219 silver (rounded, not resale or universal prices). Distinguish endurance-focused from precision-focused masterwork; highest workmanship Quality is not necessarily best all-round economics. Leywells are made of Glassweave, itself modestly priced, but finished Leywells are expensive components and non-ideal for shipping bulk mana. Explicitly include Glassweave in purchased Leywell assemblies rather than omit it from the material ledger; avoid double counting. Preserve existing single-color rules, equipment capacities and recharge rules, specialized exceptions and divine Gem prices. Industrial capacity, fabrication costs, fuel transport medium and machine operating draw remain open.
+
+---
+
+## November 24, 2026 — Author clarification: precision machinery and component value
+
+High workmanship Quality is not synonymous with best all-round economics. High-precision performance-oriented machines may sacrifice reliability, fuel economy and service life for precision, power and output; expect substantially higher annual maintenance, potentially higher fuel use and modest or shorter service life versus ordinary commercial machinery. This supersedes the earlier illustrative premium-machine assumption of universally lower maintenance and longer life; efficient bespoke designs remain possible where designed for efficiency. Exact modifiers remain open. Distinguish raw alloy stock from fabricated precision components and assembled machines. Author prefers valuable Springsteel/Nullporcelain internals and engine/Leywell assemblies to dominate harvester value rather than structural frame. Springsteel stock meeting/exceeding frame stock value and Nullporcelain stock around 32 silver are tentative calibration preferences, subject to clarification after component-cost allocation, not approved price changes.
+
+---
+
+## November 24, 2026 — Author direction: industrial machinery quality and trade
+
+Manufacturing scale and workmanship quality are independent. Cheap factories can produce junk machinery with comparable nominal work but shorter service life, higher maintenance and somewhat lower fuel efficiency. Quality matters broadly; exact industrial Quality grades/modifiers remain open. Reference machine recipes remain fixed working examples; players may propose bespoke substitutions or omissions rather than requiring a universal modular machine system now. Omitting Nullporcelain can increase environmental damage; substituting Trufula for Boughsteel is situational and retains Trufula fire vulnerability and engineering constraints. Basic mass-produced harvesters suit bulk Cindercorn; expensive specialists and marginal fuel gains need not justify premium machines. Handmade machines can be more energy/material efficient and enable delicate high-mana alchemical gardens or allow moderately skilled Leshy to maintain/harvest specialized plants. Preserve actual Craft requirements; no free skill transfer or universal capability. Review specialized material costs and secure heavy freight/restricted trade costs upward where justified; no fixed price, tariff or lifespan approved. Factory productivity study accepted in broad direction, numerical quality/trade refinements pending.
+
+---
+
+## November 24, 2026 — Mining technology balance and access (author direction)
+
+Wakecraft haulage should be situational, alchemical transport a middle ground, and clockwork superior at scale with high investment but disadvantaged in small operations. Do not immediately retune Study 3; revisit after machinery manufacturing and acquisition costs are modeled. Cheaper clockwork is a hypothesis, not a mandated outcome. Availability matters: desert Scarlands water scarcity may require expert Deepdraw practitioners for hydraulic mines; respect actual water and existing Wakecraft limits. Demand for Centaur clockwork can drive Scarlander guilds toward international trade, which Vren may encourage or discourage according to their interests. Players may navigate competing suppliers, guilds and political interests. No universal trade policy, fixed costs or quantitative Study 3 approval implied.
+
+---
+
+## November 24, 2026 — AUTHOR APPROVED: Anchored Earthworks beyond 30 days
+
+Continuously powered alchemical anchor sigils can sustain temporary Earthworks beyond the ordinary 30-day Stonecraft-maintenance limit. Temporary walls are supported by residual pure mana from the Earthcraft spell; author explicitly describes the residual structural mana as green, which gradually fades while blue mana supplied through the anchor replaces its supporting function. Once dependent on the anchor, loss of power or breakage causes the entire supported temporary structure to collapse. This supersedes the earlier unresolved beyond-30-day question. No grace period, redundancy mechanic, upkeep rate or permanent conversion is implied. Existing red-aligned Earthcraft affinity is not changed; relationship of green structural residue to that affinity remains open. Preserve permanent masonry and Slagstone exceptions.
+
+---
+
+## November 24, 2026 — AUTHOR APPROVED: Scarlands cave settlements, temporary Earthcraft and mine transport
+
+Scarlands subterranean settlements prefer natural caverns, built out with living Pazara and modest but significant Earthcraft expansions. Excessive subterranean digging increases unwanted demon encounters; some cities have ignored these constraints and suffer consequences. No fixed encounter probabilities or city names established.
+
+Temporary non-Slagstone Earthworks retain 100× conventional task productivity. They tend to crumble after 24 hours without Stonecraft maintenance; with continuous upkeep they may last up to 30 days, requiring nearly as much mana and labor as initial construction (exact maintenance cadence and totals unresolved). Continuously mana-fed alchemical anchor sigils can also stabilize them; whether anchors extend beyond 30 days remains unresolved. Permanent conventional stoneworking retains 5×; Slagstone remains the stable Earthcraft exception. Dirtmoles excel at extraction; Nymbrin excel at purification. Do not infer a numerical ore-separation multiplier.
+
+Scarlander alternatives to Centaur clockwork include Wakecraft batch haulage: miners extract ore into available tunnel capacity, withdraw for lunch or overnight, then Wakecrafters flood prepared mine routes and guide ore upward with controlled existing water. Better-equipped operations may load ore into Skyvein-lined buoyant carts, sufficiently buoyant in water with rocky payloads but not necessarily airborne. Preserve Skyvein inertia and Vital Essence upkeep. Alchemical anchor-powered elevators/lifts and conveyors are valid industrial concepts. Exact hydraulics, capacities, mana, infrastructure, safety, drainage and staffing remain open. Clockwork is the preferred superior long-term technology given extensive investment; no universal cost or throughput advantage fixed.
+
+Efficient personal anchor upkeep follows ordinary spell upkeep with one extra Duration step free (latest author clarification); preserve the existing lawful refresh procedure, actual blue mana, accessible intact anchor and connection requirements, and other Wetcraft constraints. Do not interpret the extra Duration step as free refresh, a numerical MP discount, or an automatic benefit to externally pumped industrial mana. Industrial mana-fed anchor efficiency/cost remains adjustable. Preserve lawful Wakecraft existing-water and alchemical Hex/material constraints.
+
+---
+
+## November 24, 2026 — Earthcraft excavation, prospecting and structural stability (AUTHOR APPROVED)
+
+Dirtmole Earthgliding moves the practitioner through earth by manipulating material around their body for propulsion. Earth Carving uses raw Rock-Craft to shave/remove chunks of earth or rock; distinguish travel from excavation. Author accepts revised excavation working benchmarks 100× ordinary, 1,000× exceptional top 2%, 10,000× legendary nested top 2%, relative to conventional excavation only (weighted 121.6× at equal utilization). Mineral detection is a core Earthcraft function with at least 20× conventional prospecting capability; separate detection from ore separation, whose 5× candidate remains unapproved. Ore and especially rare ore are harder to find in accessible locations: iron may be as geologically common as terrestrial iron, but deposits not associated with demon nests are much scarcer. Distinguish geological abundance, discovery, access/security and ore grade; no fixed nest frequency.
+
+Raw Earth Carving is inherently unstable for construction. Alchemical anchor sigils can stabilize such structures at continuous mana cost, preserving existing lawful alchemy and Hex constraints. Temporary structures (e.g. stone scaffolding) assist proper construction. Permanent conventional stoneworking/construction tasks assisted by Earthcraft use a Leshy-like 5× ordinary productivity reference, superseding proposed 20× stone shaping and 10× stabilization as general long-term construction assumptions. Earthcraft assists masonry rather than replacing it. Slagstone is an explicit exception: Earthcraft enables its easy molding and stable structures. Exact mana requirements, structural duration, failure behavior, recipes, prospecting success, mine support and playable mechanics remain open. Scarlanders may have alternatives to Centaur clockwork; specifics unresolved.
+
+---
+
+## November 24, 2026 — Dirtmole Earthcraft revision (author direction)
+
+Dirtmoles are intended to be approximately as common as Leshy. Earthcraft excavation should be substantially more powerful than the prior 5× ordinary benchmark; sustained walking-speed tunneling is an author illustration for calibration, not a fixed spell mechanic. Earthcraft also assists stoneworking and construction; other mining activities remain independently constrained. The author authorizes adjusting Mystarian ore richness relative to terrestrial ores as a price-calibration lever, preserving the existing mana-rich deposit tendency. Prior 5×/100×/1,000× mining-task benchmarks are under revision, not replaced by a ratified numerical ladder yet. Proposed 100×/1,000×/10,000× excavation and 20× stone shaping/10× stabilization/5× detection and separation await approval. No playable race mechanics established.
+
+---
+
+## November 24, 2026 — Study 2 conditional experimental approval
+
+The author accepts Study 2 assumptions insofar as unaffected by stronger Dirtmole Earthcraft. Retain as experimental controls: conventional mine reference 0.833 t/on-site labor-hour (independent of illustrative physical tunneling comparison); 240×8h work year; 5% depreciation and separate 5% capital opportunity cost; refinery labor and fuel trials per finished tonne (Hearthiron/alchemy hours, MP): iron (20,200)/(10,100), copper (16,150)/(8,75), aluminium (30,800)/(15,250), tungsten (35,600)/(17.5,250), silver (18,120)/(9,60); reference variable support 30/45 silver/t, capital allowance 10/20 silver/t, optional scale comparison fixed alchemical overhead 5,000 silver/year. These are provisional engineering inputs, not fixed market prices. Trial alloy mass shares Boughsteel iron/carbon 99/1, Springsteel iron/aluminium/silver 80/19/1, Hearthiron iron/tungsten 80/20; processing allowances 0.04/0.10/0.10 silver/kg, carbon trial 0.05 silver/kg. Trial freight 1 silver/t per journey and concentrate metal content iron 65%, copper 25%; refining recovery 95%. All remain adjustable. Recalculate mine labor, capital, mana, recovery, security, ore grades, all upstream-dependent metal and alloy prices and ceramic costs (Earthcraft quarrying/stoneworking impact). Silver coin/bullion calibration and embodied labor remain unresolved. No final commodity prices approved. Prior illustrative cost tables are not authoritative.
+
+---
+
+## November 24, 2026 — Ancient Codex reservoirs (AUTHOR ESTABLISHED)
+
+Ancient Codexes hold more mana than modern Codexes, are more durable, and often retain usable mana when recovered. Unlike modern rechargeable Codexes, ancient examples were not made for reuse: once depleted they cannot be recharged. Exact capacity, remaining charge, retention, durability statistics and prices remain open. Do not infer an exception to non-rechargeability from restoration services or alter modern Codex mechanics. Ancient reserves are finite salvage resources, not recurring industrial fuel supply.
+
+---
+
+## November 24, 2026 — Author-approved Springsteel and ancient salvage materials
+
+Springsteel officially replaces Thornspring (iron/aluminium/small-silver alloy); all existing equipment mechanics remain unchanged. Nullporc and Porcelain are accepted shorthand for Nullporcelain. Serpent Steel (Snakesteel) is ancient living Adamantite/Springsteel/Pazara alloy, sustaining itself indefinitely underground by siphoning depleted soil mana. Adamantite-equivalent structural strength at lower cost; principal uses are deep-mine reinforcement, underground construction/foundations, and smelting to reclaim Adamantite and Springsteel. Conventional reforging kills Pazara; Adamantite-like sword stats remain tentative. Slagstone is tough mana-activated limestone freely liquefied and recemented at modest mana cost for rapid assembly/disassembly. Mines can reuse both materials. Ancient codices and Kobold machines occasionally exceed modern capabilities. Verspryn professional demon slayers complement Scarlands Drakyn protection. Exact recipes, prices, recovery yields, MP and security contracts remain open. See Smithcraft. Snakestone as formal alias remains unconfirmed.
+
+---
+
+## November 24, 2026 — Author-established industrial material origins
+
+Boughsteel is ordinary carbon steel (predominantly iron with carbon). Adamantite is a naturally sourced distinct metal, important for military and high-end industrial machinery. The author calls the sophisticated iron/aluminium/small-silver clockwork alloy **Springsteel**; this officially replaces Thornspring (name only; mechanics unchanged). Hearthiron is an iron/tungsten alloy; finite heat storage remains. Trufula is slowly cultivated wood fed almost exclusively green-mana-rich Beanstock juice; preserve existing physical and fire properties. Skyvein is a living alloy of Scarlands Pazara and aluminium, requiring Vital Essence nourishment for stability; retain negative weight and inertia. Exact starvation consequences and alloy recipes OPEN. Nullporcelain (Nullporc) is mana-nonconductive: magical energy slides off unless applied with extreme force; intended for industrial waste management and extreme mana concentrations. Ceramics use silica/sand base materials and are substantially stronger than terrestrial ceramics, making largely glass bridges/buildings feasible, but brittleness and lack of flex increase replacement needs. No new numeric resistance, recipes, throughput, Quality gates, equipment effects or Gem prices.
+
+Cross-trained Nymbrin Anvilcant clockwork specialists can offer exceptionally valuable restoration of machines to manufactured condition and potentially modernize them without losing original materials. Preserve lawful alchemy, material conservation, actual missing inputs, Hex and lawful craft qualifications; exact service cost, eligibility, procedures and longevity OPEN.
+
+---
+
+## November 24, 2026 — Author-established mining geology and subterranean ecology
+
+Ore deposits tend to be richer in areas of high mana concentration; no mandatory ley-line association or numeric grade multiplier. Subterranean Starspawn occupy vibrant ecological niches; green Starspawn can rival Dirtmole digging capability. Demons are the real threat. Mine security starts at least comparable to plains protection and escalates sharply with depth; deepest mines almost certainly need several legendary-quality fighters. Scarlands Drakyn may specialize in subterranean protection and preemptive lair clearance for settlements and mining ventures. Canopy surface wilderness, especially forest, has higher average danger than Scarlands surface travel for a Haze-inoculated fugitive; deep underground danger vastly exceeds even deepest Canopy forests. No fixed hazard rates, depths or combat levels.
+
+High-investment mines distinguish themselves through deeper access to more valuable ores suitable for higher-grade equipment and enchantment Gems, not merely greater common-ore volume. A separate mining/salvage industry dismantles colossal subterranean Serpentari structures for metal modern smiths cannot reforge and industrially valuable construction stone, particularly in stone-scarce Scarlands. No new ancient material name, extraction method, pricing, or entitlement to divine Gems; distinguish recovered enchantment resources from divine currency rules. See Smithcraft and Worldcoil references.
+
+---
+
+# Agricultural and Mana Economy — Approved directions and working benchmarks
+
+November 24, 2026. Distinguish author-approved directions from experimental numeric references. Not a finalized market price schedule. Author's latest explicit corrections supersede older economy drafts.
+
+## Controlling sources
+- Canopy polity and mana economy: citizenship, social institutions, industrial history, Nectar, mana refining.
+- World and Shimmer: latest crop approvals and whole-farm productivity clarification.
+- 24 Meat Day subsidy study: household comparison baseline, not fixed Mossback costs.
+
+## Approved agricultural study framework
+Compare traditional farmhouse (1×), prosperous smallholding (3–5×), commercial farm (5–10×), industrial plantation (15–30×), exceptional estate (30–50×). These bands are overall marketable food output per total labor hour across the farming cycle, relative to a nonmagical traditional farmer, including attributable support labor. Not harvest-only, yield per acre, energy efficiency or guaranteed bonuses. Fully industrialized magitech targets 30× or more. Farm acreage is independent. Derive results from task-level assumptions, rotation, harvest frequencies, inputs, capital and supply chains. Ground-level fields dominate staples; elevated farms favor high-value/perishable products. Four security layers: ordinary barriers/pest control, symbiotic Starspawn (Wheathounds), wardens, regional Drakyn pack protection. Separate ordinary losses, security expenses and exceptional disaster risk.
+
+Rosewheat: dry 3,400 managmins/kg, W65 G15 B10 Black8 R2; approximately three months maturity, one harvest per suitable season. Working traditional 1–2, favorable 2–3, intensive 3–4 annual harvests. Prior 600 and 2,000–4,000 kg/acre/year traditional and advanced targets require recalibration, not per-harvest yield. Emberbeans: R33 W15 G25 B12 Black15, density/yield open. Cindercorn replaces Cindergrain; red/black drought-tolerant cereal of Scarlands border, numerical nutrition and exact morphology open.
+
+## Experimental accounting assumptions (latest handoff)
+- 240 working days/year; ordinary free unskilled wage 5 silver/day, value-added 6/day; experienced 6, artisan 8, skilled artisan 10, master 20/day. These supersede older 9/day unskilled trial for current modeling only.
+- Ordinary enslaved adult upkeep 350/year, child upkeep 60% of adult, illustrative family-adjusted upkeep per full-time worker 665/year. Separate pay, provisioning, labor value, family support, and surplus mana revenue. Leshy still need resources. Do not treat cost ledger as welfare or freedom.
+- Ordinary civilian 15 MP reference, demanding workday ~one reserve, combined short rests restore 50%, overnight replenishes. Industrial fuel half-life 30 days; Leywell collection ~90%; elemental crucibles 75–100%. Small machinery 3×, commercial 5–10× ordinary work per MP. Distinct from whole-farm output per hour.
+- Bulk prices per MP: white/green 0.08–0.15, blue 0.12–0.20, black 0.15–0.25, red 0.20–0.35; initial red fuel 0.25 silver/MP. Validate supply costs. Do not treat managmins as fuel MP.
+- Nectar fertilization 1–3 treatments/season; ~2× requirement without rotation, ~4× without rotation or rest. Exact application doses and labor remain open.
+
+## Momma Thornkin reference household
+Five people; provisional annual income 3,000, other living costs 1,695, grocery budget after existing allowances and Plenty Day half subsidy 1,078.792, residual 226.208. Preserve 10% grocery contingency exactly once and existing quantity/allowance accounting. Prior Mossback 3.20/kg full retail, 1.60/kg household price for 2kg/week is study 24 trial only, not canon. Other meat 2kg/week still at unvalidated 0.70/kg. Original weekly quantities/prices: grain/flour 12kg/.20; beans 3kg/.30; roots 10kg/.12; other vegetables 8kg/.20; fruit 7kg/.15; ordinary meat original 4kg/.70 (half displaced by Mossback in latest scenario); fish 1.5kg/.60; eggs 24/.045 each; milk 12L/.14; fats/oils 2kg/1.50; honey .5kg/.90. All prices experimental. Recalculate crops first, then full basket; not a second subsidy or contingency.
+
+No newly proposed farm costs or crop prices approved by this record.
+
+## November 24, 2026 — Business returns and industrial study (author-approved design direction)
+
+Study profitability and investment recovery alongside food prices and productivity. Ordinary enterprises should be worthwhile; optimized endgame businesses should plausibly recover invested capital in roughly **1–3 in-world years**, with extraordinary player accomplishments capable of higher returns. These are design objectives, not guaranteed bonuses or fixed market returns. Competition, demand and risks constrain profits. Favor real cost reductions and earned advantages, not inflated prices. Distinguish accounting profit, free cash flow, replacement reserves, financing, working capital, land and residual asset value. Seasonal distributions are a gameplay proposal. Previous Rosewheat capital and operating figures remain experiments. Study machine production before companion crops: raw materials, manufacturing, mana supply, Rosewheat recalibration, then companion crops and groceries.
+
+Author industrial direction: ordinary Anvilcant is normal smithing without personal MP costs; furnace and machinery inputs remain. Centaurs possess natural aptitude; foreign races commonly study the Craft. Exceptional (~100×) and legendary (~1,000×) high-end expensive-material capability are distinct from bulk throughput. Retain top-2% talent framework; exact distribution and prices unfinalized. Scarlands contain most mountains; Canopy mines comparatively precious. Dirtmoles (working name) specialize in mining and tunneling analogously to Leshy agriculture; no finalized race mechanics. Usable exposed Worldcoil routes are the bulk freight backbone, normally slow with train-like Wakecraft/Imperial segments possible. Parrot-folk offer swift flexible delivery; prospective Skyvein blimps supply remote bulk freight. See Smithcraft, Worldcoil, and Canopy economy. Model mining, beneficiation/smelting, alloy work, components, assembly, fuel, embodied labor and transport separately. No new numeric throughput, ore costs, freight prices or machine prices approved.
+
+## November 24, 2026 — Mining and refining calibration
+
+Author-approved working benchmarks: red-aligned Dirtmole/learned mining Craft gives 5× conventional mining capability; top 2% 100×; top 2% of that group 1,000×, all against conventional baseline. Shares 98%, 1.96%, 0.04% give theoretical weighted 7.26× mining-task capability if equally utilized; not whole-mine output or universal staffing. Account for hauling, concentration, drainage, ventilation, safety and external labor separately.
+
+Hearthiron forges predominantly use red mana and release depleted red mana; alchemy forges target twice refining efficiency and lower mana per comparable output than Hearthiron, with additional Hex runoff; intended to dominate bulk refining (latest author correction). Proposed comparison metric is usable metal per direct refining labor-hour at matched grade; separate recovery, energy, costs, environmental control and supporting labor. Author approves directional hybrid discharge impact weights: native 1×, immediate predecessor feeding native 2×, immediate successor fed by native 4×, nonadjacent colors 6×, unmanaged Hex 8×. Cycle red → blue → green → black → white → red. Supersedes symmetric 1/2/4/8 and all earlier alternatives. Blue environment example: blue 1, red 2, green 4, black/white 6, Hex 8. Applies to comparable concentrated depleted-mana discharge, not ordinary natural coexistence, absolute thresholds, or an MP-to-Hex conversion. Finite ecological capacity and natural directional circulation remain. Next study: ore extraction, concentration, freight and refining, comparing Hearthiron and lower-MP bulk-superior alchemy. No new ore grades or prices approved. These are relative ecological planning benchmarks, not safe emission thresholds or established conversions between pollution units. No new ore grades, input rates, forge prices, waste fees or mining Craft mechanics approved. See codex industrial economy.
+
+## November 24, 2026 — Natural mana ecology and terraforming direction
+
+Author endorses hybrid physical geography and mana ecology. Physical inputs remain necessary (green-rich land without water cannot sustain a healthy forest); mana abundance and scarcity need not rely on ley lines. Natural cycling follows red → blue → green → black → white → red; ecosystems regulate finite amounts, distinct from industrial discharge. No rigid geographic succession. Author envisages white-to-red geological activity beyond fault lines and physical ecological engineering such as dams influencing blue supply and subsequent green ecology. Treat as qualitative directions; conversion rates, thresholds, costs and actual outcomes unresolved. Latest directional discharge scale 1/2/4/6/8 applies; not a ban on mixed natural biomes. See codex industrial economy.
