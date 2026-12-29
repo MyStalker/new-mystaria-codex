@@ -2,6 +2,8 @@
 
 The Fabricator skill unlocks established Hardlight Screw tools/uses on a complete Gadget, not the Fabrication I–V manufacturing progression. Arcane Field Emitter is primary hardware, with Codex, Hex management, shape controller, screw reservoir and housing as supporting parts. Each screw used for a tether generates one 20 ft wire; each use needs actual medium, compatible supply, discharge, waste, handling and lawful geometry.
 
+For eligible channel-limited Orbcraft/Fabricator workings, purchased Fabrication ranks contribute Craft Mastery as established in [Current spellcasting, Magnitude and status effects](07-spellcasting-magnitude-and-status.md#orbcraft-channel-mastery--author-approved-december-28-2026). Equipment fuel costs and device constraints remain separate.
+
 | Quality | Equipment Power | Screw cap | Range ft | Weight | Standard matched handheld Codex MP |
 |---|---:|---:|---:|---:|---:|
 |Junk|16|4|15|1.5|3.75|
