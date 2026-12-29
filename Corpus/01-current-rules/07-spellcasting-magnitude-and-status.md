@@ -1,6 +1,12 @@
 # Current spellcasting, Magnitude and status effects
 
-Ordinary full Channel Limit = floor(1 + governing effective attribute/10 + applicable Craft Mastery). Warlocks may govern by INT or END and use half ordinary throughput, applying the +1 before their specialty multiplier and final downward rounding. Mastery accrual not finalized. One-action cast has half applicable limit, minimum 1 MP only when an eligible mana-costing spell; two actions use full CL. Cantrips can cost 0 but do not waive action/attack restrictions. External-resource Crafts must have a genuine source; Warlocks have zero natural MP, do not infer personal reserve. Additional area and duration use actual resources, not merely a known rank.
+Ordinary full Channel Limit = floor(1 + governing effective attribute/10 + applicable Craft Mastery). Warlocks may govern by INT or END and use half ordinary throughput, applying the +1 before their specialty multiplier and final downward rounding. Mastery accrual outside the explicitly approved cases remains under development. One-action cast has half applicable limit, minimum 1 MP only when an eligible mana-costing spell; two actions use full CL. Cantrips can cost 0 but do not waive action/attack restrictions. External-resource Crafts must have a genuine source; Warlocks have zero natural MP, do not infer personal reserve. Additional area and duration use actual resources, not merely a known rank.
+
+## Orbcraft Channel Mastery — author-approved December 28, 2026
+
+Extend the earlier Craft Mastery rule to Orbcraft's Fabrication discipline: each purchased Fabrication rank contributes +0.5 to Orbcraft Mastery, rounded down after summing ranks. Count purchased ranks, not the total Talent Point cost, equipment Quality, or separate tools. Apply the resulting integer bonus to the ordinary INT-governed Channel Limit for eligible Orbcraft/Fabricator channel-limited workings. Full CL = floor(1 + effective INT/10 + floor(Fabrication ranks × 0.5)); one-action CL = floor(full CL/2), with the normal one-MP minimum for eligible paid workings. Do not count the same rank again in a second Mastery pool. This does not alter the device's own fuel, Power, screw capacity, action requirements, or manufacturing permissions, and does not settle Mastery accrual for other unapproved disciplines.
+
+Example: At Fabrication III and effective INT 15, Mastery is +1, full CL is 3 MP, and one-action CL is 1 MP. At effective INT 20 with the same ranks, full CL is 4 MP and one-action CL is 2 MP.
 
 | Magnitude rank | Placement range | Ordinary area | Area MP | Maintained spells |
 |---|---|---|---:|---:|
